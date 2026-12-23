@@ -3,9 +3,27 @@
   "displayName": "Transience",
   "description": "Dark theme for VS Code.",
   "version": "0.0.1",
-  "publisher": "local",
-  "private": true,
-  "license": "UNLICENSED",
+  "publisher": "transience",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#2b2d30",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/transience/theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/transience/theme/issues"
+  },
+  "homepage": "https://github.com/transience/theme#readme",
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark",
+    "dark theme"
+  ],
   "engines": {
     "vscode": "^1.90.0"
   },
@@ -22,6 +40,6 @@
     ]
   },
   "scripts": {
-    "package": "npx --yes @vscode/vsce package --allow-missing-repository --skip-license"
+    "package": "npx --yes @vscode/vsce package"
   }
 }

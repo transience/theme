@@ -2,13 +2,13 @@
 
 ## Install
 
-1. Get `transience-theme-<version>.vsix`.
-2. Install it:
-   ```sh
-   code --install-extension transience-theme-<version>.vsix
-   ```
-   Or: Extensions view → `…` menu → **Install from VSIX…**
-3. Command Palette → **Preferences: Color Theme** → **Transience**.
+Search for **Transience** in the Extensions view, or run:
+
+```sh
+code --install-extension transience.transience-theme
+```
+
+Then: Command Palette → **Preferences: Color Theme** → **Transience**.
 
 ## Build
 
