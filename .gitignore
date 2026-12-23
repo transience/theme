@@ -1,0 +1,8 @@
+# Build output
+*.vsix
+node_modules/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,27 @@
+{
+  "name": "transience-theme",
+  "displayName": "Transience",
+  "description": "Dark theme for VS Code.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Transience",
+        "uiTheme": "vs-dark",
+        "path": "./themes/transience-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --allow-missing-repository --skip-license"
+  }
+}
